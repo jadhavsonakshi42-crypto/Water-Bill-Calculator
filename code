@@ -1,0 +1,40 @@
+#include <stdio.h>
+int main()
+{
+    char name[40];
+    char area[40];
+    int ID, Telephone_number, liters, bill;
+
+    printf("Enter customer name: ");
+    scanf("%s", name);
+
+    printf("Enter customer ID: ");
+    scanf("%d", &ID);
+
+    printf("Enter customer telephone number: ");
+    scanf("%d", &Telephone_number);
+
+    printf("Enter area name: ");
+    scanf("%s", area);
+
+    printf("Enter total liters of water consumed: ");
+    scanf("%d", &liters);
+
+    if(liters <= 1000) {
+        printf("Bill = %d", liters * 2);
+    }
+    else if(liters <= 5000) {
+        printf("Bill = %d", liters * 3);
+    }
+    else if(liters <= 10000) {
+        printf("Bill = %d", liters * 4);
+    }
+    else if(liters <= 20000) {
+        printf("Bill = %d", liters * 5);
+    }
+    else {
+        printf("Total Water Bill: %d", liters * 6);
+    }
+
+ return 0;
+}
